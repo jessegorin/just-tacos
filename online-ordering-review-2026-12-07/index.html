@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Direct Online Ordering: Year over Year</title>
+<meta name="claude:search" content="One-page year-over-year report on a restaurant's direct online ordering sales, comparing 8/26 to 12/7 in 2025 and 2026. Shows four KPI tiles, a channel table for takeout and delivery, a bar chart of net sales, and short context cards. Navy and blue Chowly-style design with a dark gradient header.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,"Helvetica Neue",Arial,system-ui,sans-serif;background:#f8f9fc;color:#3b4563;line-height:1.6}
+h1,h2,h3,.num{font-family:Lato,"Helvetica Neue",Arial,system-ui,sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+.hero{position:relative;overflow:hidden;color:#fff;padding:64px 0 88px;background:linear-gradient(165deg,#020817 0%,#001131 35%,#001f52 65%,#0c2d6b 100%)}
+.orb{position:absolute;border-radius:50%;filter:blur(60px);pointer-events:none}
+.o1{width:520px;height:520px;right:-120px;top:-160px;background:radial-gradient(circle,rgba(59,130,246,.18) 0%,transparent 70%)}
+.o2{width:420px;height:420px;left:-100px;bottom:-200px;background:radial-gradient(circle,rgba(6,182,212,.12) 0%,transparent 70%)}
+.grid{position:absolute;inset:0;opacity:.03;background-image:linear-gradient(rgba(255,255,255,.1) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.1) 1px,transparent 1px);background-size:60px 60px}
+.hero .wrap{position:relative}
+.badge{display:inline-block;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);padding:6px 16px;font-size:13px;font-weight:500;color:rgba(255,255,255,.8);margin-bottom:22px}
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#3B82F6;margin-bottom:8px}
+.hero .eyebrow{color:#38bdf8}
+h1{font-size:3rem;font-weight:900;line-height:1.08;letter-spacing:-.02em;max-width:640px}
+.hero p{margin-top:18px;max-width:560px;color:#b4c6e0;font-size:1.05rem}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-52px;position:relative}
+.kpi{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:0 20px 20px;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.kpi:before{content:"";display:block;height:4px;margin:0 -20px 18px;background:linear-gradient(90deg,#1B51A4,#3B82F6,#06B6D4)}
+.kpi .l{font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#3B82F6}
+.kpi .v{font-size:1.9rem;font-weight:800;color:#001f52;line-height:1.2;margin-top:6px}
+.chip{display:inline-block;border-radius:8px;padding:3px 10px;font-size:13px;font-weight:600;margin-top:6px}
+.up{background:#e8f6ee;color:#1f7a3d}.down{background:#fdecec;color:#b42318}
+.kpi .s{font-size:12px;color:#8b95ad;margin-top:6px}
+section{padding:56px 0 0}
+h2{font-size:1.9rem;font-weight:700;color:#0a2540;line-height:1.2;text-align:center;margin-bottom:28px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:24px;box-shadow:0 4px 12px rgba(0,0,0,.05)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:#6b7a99;text-align:right;padding:8px 10px;border-bottom:1px solid #e2e8f0}
+td{padding:13px 10px;text-align:right;border-bottom:1px solid #eef2f7;color:#3b4563}
+th:first-child,td:first-child{text-align:left}
+td:first-child{font-weight:600;color:#0a2540}
+tr.total td{background:#f0f3fa;font-weight:700;color:#001f52;border-bottom:0}
+.charts{display:grid;grid-template-columns:1.2fr 1fr;gap:20px}
+.card h3{font-size:1.1rem;font-weight:700;color:#0a2540;margin-bottom:4px}
+.card .sub{font-size:13px;color:#8b95ad;margin-bottom:14px}
+.legend{display:flex;gap:16px;font-size:12px;color:#6b7a99;margin-top:10px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.ctx{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}
+.ctx .card{border-radius:12px}
+.ctx h3{margin:4px 0 6px}
+.ctx .big{font-size:1.75rem;font-weight:800;color:#001f52;line-height:1.2;margin-bottom:4px}
+.ctx p{font-size:14px;color:#6b7a99}
+footer{margin-top:56px;padding:28px 0 36px;background:#020817;color:rgba(255,255,255,.55);font-size:13px}
+footer b{color:rgba(255,255,255,.8)}
+@media(max-width:850px){.kpis{grid-template-columns:1fr 1fr}.charts,.ctx{grid-template-columns:1fr}h1{font-size:2.25rem}}
+@media(max-width:480px){.kpis{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="orb o1"></div><div class="orb o2"></div><div class="grid"></div>
+<div class="wrap">
+<span class="badge">Direct online ordering only</span>
+<p class="eyebrow" style="margin-top:0;color:#38bdf8;font-size:11px">Aug 26 to Dec 7 · 2025 vs 2026</p>
+<h1>Direct online ordering up 6% year over year</h1>
+<p>Net sales through the restaurant's own online ordering grew from $24.0k to $25.5k while total sales fell. Delivery is the new piece. Takeout orders softened.</p>
+</div>
+</header>
+
+<main class="wrap">
+<div class="kpis">
+<div class="kpi"><p class="l">Net sales</p><p class="num v">$25,485</p><span class="chip up">+6.0%</span><p class="s">vs $24,033 in 2025</p></div>
+<div class="kpi"><p class="l">Avg order value</p><p class="num v">$29.13</p><span class="chip up">+15.5%</span><p class="s">vs $25.22 in 2025</p></div>
+<div class="kpi"><p class="l">Orders</p><p class="num v">875</p><span class="chip down">-8.2%</span><p class="s">vs 953 in 2025</p></div>
+<div class="kpi"><p class="l">Share of all net sales</p><p class="num v">9.9%</p><span class="chip up">+1.7 pts</span><p class="s">vs 8.2% in 2025</p></div>
+</div>
+
+<section>
+<p class="eyebrow" style="text-align:center">Channels</p>
+<h2>Where the growth came from</h2>
+<div class="card">
+<table>
+<thead><tr><th>Channel</th><th>Orders 2025</th><th>Orders 2026</th><th>Net sales 2025</th><th>Net sales 2026</th><th>Change</th></tr></thead>
+<tbody>
+<tr><td>Online takeout</td><td>952</td><td>825</td><td>$23,623</td><td>$22,681</td><td><span class="chip down" style="margin:0">-4.0%</span></td></tr>
+<tr><td>Online delivery</td><td>1</td><td>50</td><td>$410</td><td>$2,804</td><td><span class="chip up" style="margin:0">+$2,394</span></td></tr>
+<tr class="total"><td>Total direct online</td><td>953</td><td>875</td><td>$24,033</td><td>$25,485</td><td>+6.0%</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section>
+<p class="eyebrow" style="text-align:center">Trend</p>
+<h2>Net sales and order value</h2>
+<div class="charts">
+<div class="card">
+<h3>Net sales by channel</h3>
+<p class="sub">Aug 26 to Dec 7</p>
+<svg viewBox="0 0 440 230" width="100%" role="img" aria-label="Bar chart of net sales by channel, 2025 vs 2026">
+<g font-size="11" fill="#8b95ad" font-family="Inter,Arial,sans-serif">
+<line x1="50" y1="190" x2="430" y2="190" stroke="#e2e8f0"/>
+<line x1="50" y1="130" x2="430" y2="130" stroke="#eef2f7"/>
+<line x1="50" y1="70" x2="430" y2="70" stroke="#eef2f7"/>
+<line x1="50" y1="10" x2="430" y2="10" stroke="#eef2f7"/>
+<text x="44" y="194" text-anchor="end">$0</text>
+<text x="44" y="134" text-anchor="end">$10k</text>
+<text x="44" y="74" text-anchor="end">$20k</text>
+<text x="44" y="14" text-anchor="end">$30k</text>
+</g>
+<!-- scale: 6px per $1k, baseline y=190 -->
+<rect x="90" y="48.3" width="60" height="141.7" rx="6" fill="#b4c6e0"/>
+<rect x="160" y="53.9" width="60" height="136.1" rx="6" fill="#1B51A4"/>
+<rect x="290" y="187.5" width="60" height="2.5" rx="1" fill="#b4c6e0"/>
+<rect x="360" y="173.2" width="60" height="16.8" rx="6" fill="#1B51A4"/>
+<g font-size="12" font-weight="700" fill="#0a2540" font-family="Lato,Arial,sans-serif" text-anchor="middle">
+<text x="120" y="42">$23.6k</text><text x="190" y="48">$22.7k</text>
+<text x="320" y="181">$0.4k</text><text x="390" y="167">$2.8k</text>
+</g>
+<g font-size="12" fill="#3b4563" font-family="Inter,Arial,sans-serif" text-anchor="middle">
+<text x="155" y="212">Online takeout</text><text x="355" y="212">Online delivery</text>
+</g>
+</svg>
+<div class="legend"><span><i style="background:#b4c6e0"></i>2025</span><span><i style="background:#1B51A4"></i>2026</span></div>
+</div>
+<div class="card">
+<h3>Average order value</h3>
+<p class="sub">Net sales per order</p>
+<svg viewBox="0 0 300 230" width="100%" role="img" aria-label="Bar chart of average order value, 2025 vs 2026">
+<line x1="20" y1="190" x2="290" y2="190" stroke="#e2e8f0"/>
+<!-- scale: 5px per $1 -->
+<rect x="60" y="63.8" width="70" height="126.2" rx="6" fill="#b4c6e0"/>
+<rect x="160" y="44.4" width="70" height="145.6" rx="6" fill="#1B51A4"/>
+<g font-size="14" font-weight="800" fill="#001f52" font-family="Lato,Arial,sans-serif" text-anchor="middle">
+<text x="95" y="57">$25.22</text><text x="195" y="38">$29.13</text>
+</g>
+<g font-size="12" fill="#3b4563" font-family="Inter,Arial,sans-serif" text-anchor="middle">
+<text x="95" y="212">2025</text><text x="195" y="212">2026</text>
+</g>
+</svg>
+</div>
+</div>
+</section>
+
+<section>
+<p class="eyebrow" style="text-align:center">Context</p>
+<h2>What is behind the numbers</h2>
+<div class="ctx">
+<div class="card">
+<p class="eyebrow">Delivery</p>
+<p class="num big">50 orders</p>
+<h3>New this year</h3>
+<p>Online delivery went from a single order to 50, with an average ticket of $56. That alone added about $2.4k.</p>
+</div>
+<div class="card">
+<p class="eyebrow">Takeout</p>
+<p class="num big">+10.8% AOV</p>
+<h3>Bigger tickets, fewer orders</h3>
+<p>The average takeout order rose from $24.81 to $27.49. Order count fell by 127, which is the area to work on next.</p>
+</div>
+<div class="card">
+<p class="eyebrow">Discounts</p>
+<p class="num big">2.8%</p>
+<h3>Of gross online sales</h3>
+<p>Online discounts were $746 on $26.3k gross, up from $631 on $24.7k (2.6%). Promo use is steady.</p>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<p><b>Source:</b> Toast Sales Summary exports, Dining options summary. Direct online ordering = "Online Ordering - Takeout" and "Online Ordering - Delivery". Marketplace channels (DoorDash, Uber Eats, Grubhub) are excluded.</p>
+<p style="margin-top:6px">Periods: Aug 26 to Dec 6, 2025 (88 days of sales) and Aug 26 to Dec 7, 2026. Net sales are after discounts and refunds.</p>
+</div>
+</footer>
+</body>
+</html>
